@@ -55,3 +55,4 @@ window.addEventListener('storage', e => { if (e.key === F.KEY && e.newValue) { t
   } else { App.state = F.sample(); persist(App.state); }
   go();
 })();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
