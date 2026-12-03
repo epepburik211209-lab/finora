@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FINORA - Aplikasi Catatan Keuangan Pribadi</title>
+<meta name="description" content="FINORA: catat pemasukan, pengeluaran, tabungan, dan dompet virtual. Data tersimpan di perangkatmu. Manage Your Money, Own Your Future.">
+<meta name="theme-color" content="#0b0d0c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="FINORA - Personal Finance Dashboard">
+<meta property="og:description" content="Catat dan kelola keuangan pribadi. Manage Your Money, Own Your Future.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"FINORA","applicationCategory":"FinanceApplication","inLanguage":"id","description":"Aplikasi catatan keuangan pribadi"}</script>
+</head>
+<body>
+<div id="app">
+  <aside id="side"></aside>
+  <div id="main">
+    <header id="top"></header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <nav id="bottom" aria-label="Navigasi bawah"></nav>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><h1>FINORA</h1><p>Aktifkan JavaScript untuk memakai aplikasi catatan keuangan FINORA.</p></noscript>
+<script src="core.js"></script>
+<script src="ui.js"></script>
+<script src="views.js"></script>
+<script src="more.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

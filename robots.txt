@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://GANTI-DOMAIN-KAMU/sitemap.xml
